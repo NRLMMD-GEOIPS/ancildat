@@ -72,7 +72,7 @@ $(FORTRAN_UTILS_LIB)/string_operations.o:
 
 $(LIB)/lib%.so: %.f90
 	mkdir -p $(INC) $(LIB)
-	f2py $(F2PCFLAGS) -m lib$* -c $?
+	f2py $(F2PCFLAGS) -m lib$* -c $^
 	touch $(LIB)/__init__.py
 	mv lib$**.so $(LIB)/lib$*.so
 
