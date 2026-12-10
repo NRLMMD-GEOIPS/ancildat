@@ -78,7 +78,7 @@ module ancildat
         ! Make sure the path exists
         inquire(file=storage_path, exist=dexist)
         if (.not. dexist) then
-            call system('mkdir '//storage_path, stat)
+            call system('mkdir -p '//storage_path, stat)
             if (stat /= 0) then
                 call IOStatusError(stat, code)
                 return
