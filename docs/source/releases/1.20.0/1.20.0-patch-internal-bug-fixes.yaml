@@ -1,0 +1,48 @@
+bug fix:
+- title: 'Change src/makefile f2py line from question mark to caret.'
+  description: |
+    This appears to be the only functional update, otherwise standard formatting/sync updates.
+  files:
+    deleted:
+    - ''
+    moved:
+    - ''
+    added:
+    - ''
+    modified:
+    - 'src/makefile'
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19
+- title: 'Make parent directories for dynamic ancildat'
+  description: |
+    In the event the directory does not already exist, ensure parent directories are
+    created. Add -p to the mkdir system command.
+  files:
+    deleted:
+    - ''
+    moved:
+    - ''
+    added:
+    - ''
+    modified:
+    - 'src/ancildat.f90'
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19
+testing:
+- title: 'Add integration test script that just runs build docs and linting.'
+  description: |
+    Doesn't really do much, but replace test_all.sh
+  files:
+    deleted:
+    - ''
+    moved:
+    - ''
+    added:
+    - 'tests/integration_tests/test_package.py'
+    modified:
+    - ''
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19
